@@ -20,7 +20,7 @@
 
 <!-- Hi there! I’m a third year PhD student in the Department of CST at University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). My PhD research lies in the intersection field of **Computer Graphics** and **Machine Learning**. My research background includes content adaptive rendering and real-time 3D Reconstruction. I care about **world models** and **embodied AI safety**. -->
 
-Hi there! I'm a third-year PhD student in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). My research sits at the intersection of **Computer Graphics** and **Machine Learning**, with a background in content-adaptive rendering and real-time 3D reconstruction. I care about **world models** and **embodied AI safety**.
+Hi there! I'm a third-year PhD student in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, with experience in 3D scene generation, 3D reconstruction (3DGS), and agentic pipelines, and a background in perceptual video quality.
 
 Previously, I earned a B.Sc. in **pure math** at the University of Toronto and an M.Sc. in **computer engineering** at McGill University. I'm just an ordinary person who has been incredibly lucky to meet so many great people along the way. I'm deeply grateful for the guidance and trust of my PhD advisor [Prof. Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/), [Prof. Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) and [Prof. Morgan McGuire](https://casual-effects.com/morgan/index.html) at McGill, and my supervisors at Tencent, NVIDIA and Huawei.
 
@@ -158,12 +158,13 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We present V-CAGE, an agentic framework for autonomous robotic data synthesis that leverages foundation models to bridge high-level semantic reasoning with low-level physical interaction. By centralizing semantic layout planning and visual self-verification, V-CAGE fully automates the end-to-end pipeline for highly scalable robotic datasets.</p> -->
 </div>
 <div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/seeing_enough.jpg">
-<span style="font-weight: bold; font-size: 1.1em;">Seeing enough: non-reference perceptual resolution selection for power-efficient client-side rendering</span>
+<img class="proj" style="width:100% !important; max-width:100% !important; height:auto !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/seeing_enough_fig1.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Seeing Enough: No-Reference Prediction of Perceptually Sufficient Rendering Resolution from a Single Probe Frame</span>
 <br>
-<strong>Yaru Liu</strong>, Dayllon Vinícius Xavier Lemos, Ali Bozorgian, Chengxi Zeng, Alexander Hepburn, Arnau Raventos, 2026
+<strong>Yaru Liu</strong>, 2026
 <br>
-<a href="https://arxiv.org/abs/2604.07959">[Paper]</a>
+<em>Under review</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">Predicts the lowest rendering resolution with no visible quality loss from a single full-resolution probe frame, saving 41% of rendered pixels (2.4× a motion-based controller) at 0.82 ms every 240 frames.</p>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We propose a non-reference method leveraging the spatio-temporal limits of human vision to predict the lowest resolution that remains perceptually indistinguishable from maximum quality. This enables highly efficient, perception-guided client-side rendering on power-constrained devices.</p> -->
 </div>
 <div class="entry-card">
