@@ -28,7 +28,8 @@ permalink: /zh/
 
 欢迎联系合作🩵
 
-邮箱：yl962 [at] cam [dot] ac [dot] uk &nbsp;|&nbsp; 微信：sophiarfl
+邮箱：yl962 [at] cam [dot] ac [dot] uk<br>
+微信：sophiarfl
   </div>
 </div>
 

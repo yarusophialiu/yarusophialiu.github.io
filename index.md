@@ -28,7 +28,8 @@ Beyond research, I love business and fashion. I've founded 3 startups, 1 of whic
 
 Feel free to reach out for collaboration🩵
 
-Email: yl962 [at] cam [dot] ac [dot] uk &nbsp;|&nbsp; WeChat: sophiarfl
+Email: yl962 [at] cam [dot] ac [dot] uk<br>
+WeChat: sophiarfl
   </div>
 </div>
 
