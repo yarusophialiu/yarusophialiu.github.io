@@ -1,6 +1,6 @@
 <!-- "Aren't the pleasures of the affections greater than the pleasures of the senses? And aren't the pleasures of the intellect greater than the pleasures of the affections?" -->
 
-<br>
+<div style="text-align:right; margin-bottom:8px;"><a href="/zh/" style="display:inline-block; padding:3px 12px; border:1px solid #4da6ff; border-radius:14px; font-size:0.85em; text-decoration:none;">中文</a></div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; margin-bottom: 30px;">
   <!-- Left Column: Profile Picture -->
@@ -20,13 +20,15 @@
 
 <!-- Hi there! I’m a third year PhD student in the Department of CST at University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). My PhD research lies in the intersection field of **Computer Graphics** and **Machine Learning**. My research background includes content adaptive rendering and real-time 3D Reconstruction. I care about **world models** and **embodied AI safety**. -->
 
-Hi there! I'm a third-year PhD student in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, with experience in 3D scene generation, 3D reconstruction (3DGS), and agentic pipelines, and a background in perceptual video quality.
+Hi there! I'm a PhD candidate in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, with experience in 3D scene generation, 3D reconstruction (3DGS), and agentic pipelines, and a background in perceptual video quality.
 
 Previously, I earned a B.Sc. in **pure math** at the University of Toronto and an M.Sc. in **computer engineering** at McGill University. I'm just an ordinary person who has been incredibly lucky to meet so many great people along the way. I'm deeply grateful for the guidance and trust of my PhD advisor [Prof. Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/), [Prof. Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) and [Prof. Morgan McGuire](https://casual-effects.com/morgan/index.html) at McGill, and my supervisors at Tencent, NVIDIA and Huawei.
 
 Beyond research, I love business and fashion. I've founded 3 startups, 1 of which was acquired, and I'm drawn to problems with high technical barriers. I'm driven by practical questions, and business often anchors my academic pursuits, while fashion is my creative therapy. To me, research, business and fashion don't just coexist. They complement and elevate one another.
 
 Feel free to reach out for collaboration🩵
+
+Email: yl962 [at] cam [dot] ac [dot] uk &nbsp;|&nbsp; WeChat: sophiarfl
   </div>
 </div>
 
@@ -60,6 +62,7 @@ Feel free to reach out for collaboration🩵
 <div style="flex:1 1 auto; min-width:0;">
 <div style="font-weight:bold; font-size:1.05em;">McGill University</div>
 <div style="font-size:0.9em; margin-top:4px;">M.Sc. in Computer Engineering</div>
+<div style="font-size:0.9em; margin-top:4px;">GPA 3.94/4.0 · Ranked 1st in core coursework</div>
 <div style="font-size:0.9em; margin-top:4px;">Supervised by <a href="https://www.cim.mcgill.ca/~derek/">Prof. Derek Nowrouzezahrai</a> and <a href="https://casual-effects.com/morgan/index.html">Prof. Morgan McGuire</a></div>
 <div style="font-size:0.9em; margin-top:4px;"><em>Sep 2021 – Aug 2023</em></div>
 </div>
@@ -122,7 +125,7 @@ Feel free to reach out for collaboration🩵
 <br>AI Rendering Group
 <!-- United Kingdom -->
 <br><em>Oct 2024 – Oct 2025</em>
-<div style="margin: 8px 0 0 0; font-size: 0.9em;">Proposed a novel method to cut computational overhead by 50% on edge devices with zero degradation in visual fidelity. Worked on 3D Gaussian Splatting (3DGS) framework on edge devices.</div>
+<div style="margin: 8px 0 0 0; font-size: 0.9em;">Proposed a novel method to cut computational overhead by 40% on edge devices with zero degradation in visual fidelity. Worked on 3D Gaussian Splatting (3DGS) framework on edge devices.</div>
 </div>
 </div>
 </div>
