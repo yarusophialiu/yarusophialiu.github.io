@@ -63,7 +63,8 @@ WeChat: sophiarfl
 <div style="flex:1 1 auto; min-width:0;">
 <div style="font-weight:bold; font-size:1.05em;">McGill University</div>
 <div style="font-size:0.9em; margin-top:4px;">M.Sc. in Computer Engineering</div>
-<div style="font-size:0.9em; margin-top:4px;">GPA 3.94/4.0 · Ranked 1st in core coursework</div>
+<div style="font-size:0.9em; margin-top:4px;"><strong>GPA 3.94/4.0</strong></div>
+<div style="font-size:0.9em; margin-top:4px;">Ranked <strong>1st</strong> in core coursework</div>
 <div style="font-size:0.9em; margin-top:4px;">Supervised by <a href="https://www.cim.mcgill.ca/~derek/">Prof. Derek Nowrouzezahrai</a> and <a href="https://casual-effects.com/morgan/index.html">Prof. Morgan McGuire</a></div>
 <div style="font-size:0.9em; margin-top:4px;"><em>Sep 2021 – Aug 2023</em></div>
 </div>

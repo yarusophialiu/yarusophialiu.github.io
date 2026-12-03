@@ -60,7 +60,8 @@ permalink: /zh/
 <div style="flex:1 1 auto; min-width:0;">
 <div style="font-weight:bold; font-size:1.05em;">麦吉尔大学</div>
 <div style="font-size:0.9em; margin-top:4px;">计算机工程硕士</div>
-<div style="font-size:0.9em; margin-top:4px;">GPA 3.94/4.0 · 核心课程排名第一</div>
+<div style="font-size:0.9em; margin-top:4px;"><strong>GPA 3.94/4.0</strong></div>
+<div style="font-size:0.9em; margin-top:4px;">核心课程排名<strong>第一</strong></div>
 <div style="font-size:0.9em; margin-top:4px;">导师：<a href="https://www.cim.mcgill.ca/~derek/">Derek Nowrouzezahrai</a> 教授、<a href="https://casual-effects.com/morgan/index.html">Morgan McGuire</a> 教授</div>
 <div style="font-size:0.9em; margin-top:4px;"><em>2021 年 9 月 – 2023 年 8 月</em></div>
 </div>
