@@ -96,7 +96,11 @@ Feel free to reach out for collaboration🩵
 <br>World Model
 <!-- Shenzhen, China -->
 <br><em>Jun 2026 – Present</em>
-<div style="margin: 8px 0 0 0; font-size: 0.9em;">Built a 3D reconstruction pipeline that ingests multiple generatively-produced videos and reconstructs coherent, geometrically consistent scenes.</div>
+<ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
+<li>Agentic pipeline turning real-world videos into simulatable environments.</li>
+<li>3D reconstruction for text/image → 3D scene generation: fused multiple generated videos into one consistent 3DGS scene.</li>
+<li>Co-authored Register3D, a 3D scene generation model conditioned on reconstruction registers: ~40% lower geometric error than prior multi-view methods.</li>
+</ul>
 </div>
 </div>
 <div class="entry-card" style="display:flex; gap:14px; align-items:flex-start;">
@@ -134,6 +138,15 @@ Feel free to reach out for collaboration🩵
 <br>
 <a href="https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/">[Paper]</a>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We exploit the spatio-temporal limits of the human visual system to adaptively adjust frame rate and resolution based on scene content and motion. A lightweight neural network predicts the optimal configuration to maximize perceptual quality while minimizing rendering load under bandwidth constraints. Our approach successfully optimizes perceived quality while reducing 50%+ computational costs.</p> -->
+</div>
+<div class="entry-card">
+<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/register3d.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Register3D: Reconstruction Registers as Compact Context for 3D Scene Generation from Partial Views</span>
+<br>
+Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 2026
+<br>
+<em>Under review</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">Transfers pretrained 3D reconstruction registers into compact context for 3D scene generation, integrating fragmented partial views into coherent, geometrically consistent scene assets.</p>
 </div>
 <div class="entry-card">
 <img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/vcage.png">
