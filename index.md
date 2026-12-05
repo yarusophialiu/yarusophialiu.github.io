@@ -102,8 +102,8 @@ WeChat: sophiarfl
 <!-- Shenzhen, China -->
 <br><em>Jun 2026 – Present</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
-<li>Agentic pipeline turning real-world videos into simulatable environments.</li>
-<li>3D reconstruction for text/image → 3D scene generation: fused multiple generated videos into one consistent 3DGS scene.</li>
+<li>Agentic 3D world generation.</li>
+<li>3D scene generation: fused multiple generated videos into one consistent 3DGS scene.</li>
 <li>Co-authored Register3D, a 3D scene generation model conditioned on reconstruction registers: ~40% lower geometric error than prior multi-view methods.</li>
 </ul>
 </div>

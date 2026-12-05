@@ -98,8 +98,8 @@ permalink: /zh/
 <br>世界模型
 <br><em>2026 年 6 月 – 至今</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
-<li>搭建 agentic pipeline，将真实世界视频转化为可仿真的环境。</li>
-<li>负责文本/图像 → 3D 场景生成中的 3D 重建：将多段生成视频融合为一个几何一致的 3DGS 场景。</li>
+<li>Agentic 3D 世界生成。</li>
+<li>3D 场景生成：将多段生成视频融合为一个几何一致的 3DGS 场景。</li>
 <li>合著 Register3D，一个以重建 registers 为条件的 3D 场景生成模型：几何误差比此前的多视角方法降低约 40%。</li>
 </ul>
 </div>
