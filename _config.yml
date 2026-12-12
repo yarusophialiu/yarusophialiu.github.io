@@ -34,7 +34,7 @@ timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 analytics:
   provider: "google-gtag"
   google:
-    tracking_id: "G-XXXXXXXXXX" # TODO: replace with your GA4 Measurement ID
+    tracking_id: "G-NS4EHCC7CZ"
     anonymize_ip: false
 
 include:
