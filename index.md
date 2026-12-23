@@ -227,7 +227,7 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 
 ## Open Source Frameworks
 
-- Lead **TrajZip**: Shrink robot trajectory datasets by ~90% without hurting policy training. [[GitHub]](https://github.com/yarusophialiu/TrajZip)
+- (Lead) **TrajZip**: Shrink robot trajectory datasets by ~90% without hurting policy training. [[GitHub]](https://github.com/yarusophialiu/TrajZip)
 
 ## Patent
 
