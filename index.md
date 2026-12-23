@@ -83,11 +83,17 @@ WeChat: sophiarfl
 <style>
 .entry-card { padding:16px; border:1px solid rgba(128,128,128,0.25); border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,0.06); margin-bottom:18px; transition:box-shadow .2s ease, transform .2s ease; }
 .entry-card:hover { box-shadow:0 6px 16px rgba(0,0,0,0.12); transform:translateY(-2px); }
-#main .entry-card img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
-.two-col { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start; width:100%; margin-top:40px; }
+#main .entry-card:not(.proj-card) img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
+.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start; width:100%; margin-top:40px; }
 .two-col > div { min-width:0; }
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
+.proj-card { display:flex; gap:20px; align-items:center; }
+.entry-card.proj-card { border:none; box-shadow:none; border-radius:0; padding:0; margin-bottom:28px; }
+.entry-card.proj-card:hover { box-shadow:none; transform:none; }
+.proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:180px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
+.proj-card .proj-text { flex:1 1 auto; min-width:0; }
+@media (max-width:600px) { .proj-card { flex-direction:column; align-items:stretch; } .proj-card img.proj { width:100% !important; max-width:100% !important; } }
 </style>
 
 <div class="two-col">
@@ -97,7 +103,7 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_tencent.png" style="width:80px !important; max-width:80px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">Tencent (Qingyun Plan)</span>
-<br>Research Scientist Intern
+<br>Research Scientist Intern (China/UK)
 <br>World Model
 <!-- Shenzhen, China -->
 <br><em>Jun 2026 – Present</em>
@@ -114,7 +120,7 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_nvidia.png" style="width:60px !important; max-width:60px !important; height:auto !important; border-radius:12px;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">NVIDIA</span>
-<br>Research Scientist Intern
+<br>Research Scientist Intern (UK)
 <br>Real-time Graphics Group
 <!-- · United Kingdom -->
 <br><em>Oct 2025 – Apr 2026</em>
@@ -125,7 +131,7 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_huawei.png" style="width:80px !important; max-width:80px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">Huawei R&amp;D UK</span>
-<br>Research Scientist Intern
+<br>Research Scientist Intern (UK)
 <br>AI Rendering Group
 <!-- United Kingdom -->
 <br><em>Oct 2024 – Oct 2025</em>
@@ -135,8 +141,9 @@ WeChat: sophiarfl
 </div>
 <div>
 <h2 class="col-title">Projects</h2>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/streaming_adaptive.jpg">
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/streaming_adaptive.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Streaming of rendered content with adaptive frame rate and resolution</span>
 <br>
 <strong>Yaru Liu</strong>, Joseph March, Rafal Mantiuk
@@ -146,8 +153,10 @@ WeChat: sophiarfl
 <a href="https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/">[Paper]</a>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We exploit the spatio-temporal limits of the human visual system to adaptively adjust frame rate and resolution based on scene content and motion. A lightweight neural network predicts the optimal configuration to maximize perceptual quality while minimizing rendering load under bandwidth constraints. Our approach successfully optimizes perceived quality while reducing 50%+ computational costs.</p> -->
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/register3d.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/register3d.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Register3D: Reconstruction Registers as Compact Context for 3D Scene Generation from Partial Views</span>
 <br>
 Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 2026
@@ -155,8 +164,10 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <em>Under review, CVPR 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Transfers pretrained 3D reconstruction registers into compact context for 3D scene generation, integrating fragmented partial views into coherent, geometrically consistent scene assets.</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/recolored.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/recolored.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered</span>
 <br>
 Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
@@ -164,8 +175,10 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <em>Under review, ICME 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">A visibility-partitioned evaluation protocol for background leaks in reprojected RGB-D panoramas, measuring both color error and depth ordering at each leak; across eight inpainting models, none significantly beats nearest-neighbor fill on LPIPS.</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/vcage.png">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/vcage.png">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation</span>
 <br>
 <strong>Yaru Liu</strong>, Ao-bo Wang, Nanyang Ye, 2026
@@ -173,8 +186,10 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <a href="https://arxiv.org/abs/2604.09036">[Paper]</a>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We present V-CAGE, an agentic framework for autonomous robotic data synthesis that leverages foundation models to bridge high-level semantic reasoning with low-level physical interaction. By centralizing semantic layout planning and visual self-verification, V-CAGE fully automates the end-to-end pipeline for highly scalable robotic datasets.</p> -->
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:auto !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/seeing_enough_fig1.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/seeing_enough_fig1.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Seeing Enough: No-Reference Prediction of Perceptually Sufficient Rendering Resolution from a Single Probe Frame</span>
 <br>
 <strong>Yaru Liu</strong>, 2026
@@ -183,8 +198,10 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Predicts the lowest rendering resolution with no visible quality loss from a single full-resolution probe frame, saving 41% of rendered pixels (2.4× a motion-based controller) at 0.82 ms every 240 frames.</p>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We propose a non-reference method leveraging the spatio-temporal limits of human vision to predict the lowest resolution that remains perceptually indistinguishable from maximum quality. This enables highly efficient, perception-guided client-side rendering on power-constrained devices.</p> -->
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/dropfastriseslow.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/dropfastriseslow.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Drop fast, rise slow: perceptual asymmetry of resolution changes in dynamic resolution scaling</span>
 <br>
 <strong>Yaru Liu</strong>, Rafal Mantiuk
@@ -192,16 +209,20 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <em>In preparation for SIGGRAPH 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Psychophysical experiments show that resolution switches in dynamic resolution scaling are no more visible than hidden changes, and that lowering resolution is harder to notice than raising it. We use this asymmetry to derive a policy that drops resolution quickly and restores it gradually; in an interactive game, players could not tell it from full-resolution rendering.</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/spem.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/spem.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">SPEM-F: Accounting for Eye Motion in Image and Video Quality Metrics</span>
 <br>
 Pontus Ebelin, <strong>Yaru Liu</strong>, Niklas Sanden, Dounia Hammou, Daqi Lin, Tomas Akenine-Möller, Rafal Mantiuk, 2026
 <br>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">A novel preprocessing filter that models smooth pursuit eye motion and physiologically simulates visual system latency, significantly improving prediction accuracy for temporal rendering artifacts and fast motion.</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/m3ashy.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/m3ashy.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">M3ashy: Multi-modal material synthesis via hyperdiffusion</span>
 <br>
 Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu</strong>, Cengiz Oztireli
@@ -211,8 +232,10 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38363">[Paper]</a>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">This framework enables neural material synthesis utilizing hyperdiffusion to learn the distribution over material weights. It provides flexible generation guided by multi-modal inputs such as material types, text descriptions, or reference images.</p> -->
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/i3d_cover.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="assets/images/i3d_cover.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Real-Time Scene Reconstruction using Light Field Probes</span>
 <br>
 <strong>Yaru Liu</strong>, Derek Nowrouzezahrai, Morgan McGuire
@@ -221,6 +244,7 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 <br>
 <a href="https://arxiv.org/abs/2507.14624">[Paper]</a>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">Our approach leverages sparse real-world images to generate multi-scale implicit representations of scene geometries. By introducing a novel probe data structure, we accurately capture depths to decouple rendering performance from scene complexity.</p> -->
+</div>
 </div>
 </div>
 </div>

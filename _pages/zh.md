@@ -80,11 +80,17 @@ permalink: /zh/
 <style>
 .entry-card { padding:16px; border:1px solid rgba(128,128,128,0.25); border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,0.06); margin-bottom:18px; transition:box-shadow .2s ease, transform .2s ease; }
 .entry-card:hover { box-shadow:0 6px 16px rgba(0,0,0,0.12); transform:translateY(-2px); }
-#main .entry-card img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
-.two-col { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start; width:100%; margin-top:40px; }
+#main .entry-card:not(.proj-card) img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
+.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start; width:100%; margin-top:40px; }
 .two-col > div { min-width:0; }
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
+.proj-card { display:flex; gap:20px; align-items:center; }
+.entry-card.proj-card { border:none; box-shadow:none; border-radius:0; padding:0; margin-bottom:28px; }
+.entry-card.proj-card:hover { box-shadow:none; transform:none; }
+.proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:180px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
+.proj-card .proj-text { flex:1 1 auto; min-width:0; }
+@media (max-width:600px) { .proj-card { flex-direction:column; align-items:stretch; } .proj-card img.proj { width:100% !important; max-width:100% !important; } }
 </style>
 
 <div class="two-col">
@@ -129,8 +135,9 @@ permalink: /zh/
 </div>
 <div>
 <h2 class="col-title">项目</h2>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/streaming_adaptive.jpg">
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/streaming_adaptive.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Streaming of rendered content with adaptive frame rate and resolution</span>
 <br>
 <strong>Yaru Liu</strong>, Joseph March, Rafal Mantiuk
@@ -139,8 +146,10 @@ permalink: /zh/
 <br>
 <a href="https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/">[论文]</a>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/register3d.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/register3d.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Register3D: Reconstruction Registers as Compact Context for 3D Scene Generation from Partial Views</span>
 <br>
 Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 2026
@@ -148,8 +157,10 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <em>CVPR 2027 审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">将预训练 3D 重建模型的 registers 作为 3D 场景生成的紧凑上下文，把零散的局部视角整合为连贯、几何一致的场景资产。</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/recolored.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/recolored.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered</span>
 <br>
 Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
@@ -157,16 +168,20 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <em>ICME 2027 审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">针对 RGB-D 全景图重投影中背景泄漏的可见性分区评测方案，在每个泄漏处同时衡量颜色误差和深度前后关系；在八个修复模型中，没有一个在 LPIPS 上显著优于最近邻填充。</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/vcage.png">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/vcage.png">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation</span>
 <br>
 <strong>Yaru Liu</strong>, Ao-bo Wang, Nanyang Ye, 2026
 <br>
 <a href="https://arxiv.org/abs/2604.09036">[论文]</a>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:auto !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/seeing_enough_fig1.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/seeing_enough_fig1.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Seeing Enough: No-Reference Prediction of Perceptually Sufficient Rendering Resolution from a Single Probe Frame</span>
 <br>
 <strong>Yaru Liu</strong>, 2026
@@ -174,8 +189,10 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <em>CVPR 2027 审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">仅用一帧全分辨率 probe frame 预测画质无可见损失的最低渲染分辨率，节省 41% 的渲染像素（是基于运动的控制器的 2.4 倍），每 240 帧仅需 0.82 ms。</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/dropfastriseslow.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/dropfastriseslow.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Drop fast, rise slow: perceptual asymmetry of resolution changes in dynamic resolution scaling</span>
 <br>
 <strong>Yaru Liu</strong>, Rafal Mantiuk
@@ -183,16 +200,20 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <em>准备投稿 SIGGRAPH 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">心理物理实验表明，动态分辨率缩放中分辨率切换的瞬间并不比隐藏切换更容易被察觉，而且降低分辨率比提高分辨率更难被注意到。我们据此设计了"快降慢升"的分辨率调整策略；在交互式游戏中，玩家无法将其与全分辨率渲染区分开。</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/spem.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/spem.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">SPEM-F: Accounting for Eye Motion in Image and Video Quality Metrics</span>
 <br>
 Pontus Ebelin, <strong>Yaru Liu</strong>, Niklas Sanden, Dounia Hammou, Daqi Lin, Tomas Akenine-Möller, Rafal Mantiuk, 2026
 <br>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">一种新的预处理滤波器，模拟人眼的平滑追踪运动和视觉系统的生理延迟，显著提升对时域渲染瑕疵和快速运动的预测精度。</p>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/m3ashy.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/m3ashy.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">M3ashy: Multi-modal material synthesis via hyperdiffusion</span>
 <br>
 Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu</strong>, Cengiz Oztireli
@@ -201,8 +222,10 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 <br>
 <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38363">[论文]</a>
 </div>
-<div class="entry-card">
-<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/i3d_cover.jpg">
+</div>
+<div class="entry-card proj-card">
+<img class="proj" src="/assets/images/i3d_cover.jpg">
+<div class="proj-text">
 <span style="font-weight: bold; font-size: 1.1em;">Real-Time Scene Reconstruction using Light Field Probes</span>
 <br>
 <strong>Yaru Liu</strong>, Derek Nowrouzezahrai, Morgan McGuire
@@ -210,6 +233,7 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 <em>I3D 2024, Poster</em>
 <br>
 <a href="https://arxiv.org/abs/2507.14624">[论文]</a>
+</div>
 </div>
 </div>
 </div>
