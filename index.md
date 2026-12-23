@@ -88,8 +88,9 @@ WeChat: sophiarfl
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
 .proj-card { display:flex; gap:20px; align-items:center; }
-.proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:180px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
-.proj-card .proj-text { flex:1 1 auto; min-width:0; }
+.proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:150px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
+.proj-card .proj-text { flex:1 1 auto; min-width:0; font-size:0.85em; line-height:1.4; }
+.proj-card .proj-text p { font-size:0.95em !important; margin:4px 0 0 0 !important; }
 @media (max-width:600px) { .proj-card { flex-direction:column; align-items:stretch; } .proj-card img.proj { width:100% !important; max-width:100% !important; } }
 </style>
 
@@ -165,7 +166,7 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <div class="entry-card proj-card">
 <img class="proj" src="assets/images/recolored.jpg">
 <div class="proj-text">
-<span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered</span>
+<span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered: Visibility-Partitioned Evaluation of Reprojected Panorama Completion</span>
 <br>
 Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <br>
