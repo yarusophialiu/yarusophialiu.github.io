@@ -121,7 +121,7 @@ permalink: /zh/
 </div>
 </div>
 <div class="entry-card" style="display:flex; gap:14px; align-items:flex-start;">
-<div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="/assets/images/logo_huawei.png" style="width:80px !important; max-width:80px !important; height:auto !important;"></div>
+<div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="/assets/images/logo_huawei.png" style="width:60px !important; max-width:60px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">华为英国研究所</span>
 <br>研究科学家实习生
