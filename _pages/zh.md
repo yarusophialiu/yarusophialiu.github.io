@@ -45,7 +45,7 @@ permalink: /zh/
 <br>
 <h2 class="col-title">教育经历</h2>
 
-<div style="display:flex; flex-direction:column; gap:12px; margin:10px 0;">
+<div style="display:flex; flex-direction:column; gap:6px; margin:10px 0;">
 <div style="border:1px solid rgba(128,128,128,0.35); border-radius:10px; box-sizing:border-box; padding:14px 18px; display:flex; gap:18px; align-items:center;">
 <div style="flex:0 0 70px; text-align:center;"><img src="/assets/images/logo_cambridge.png" style="height:50px !important; width:auto !important; max-width:100% !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
@@ -99,9 +99,7 @@ permalink: /zh/
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="/assets/images/logo_tencent.png" style="width:80px !important; max-width:80px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">腾讯（青云计划）</span>
-<br>研究科学家实习生
-<br>世界模型
-<br><em>2026 年 6 月 – 至今</em>
+<br>研究科学家实习生（中国/英国） · 世界模型 · <em>2026 年 6 月 – 至今</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
 <li>Agentic 3D 世界生成。</li>
 <li>轨迹视频生成。</li>
@@ -115,9 +113,7 @@ permalink: /zh/
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="/assets/images/logo_nvidia.png" style="width:60px !important; max-width:60px !important; height:auto !important; border-radius:12px;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">英伟达 NVIDIA</span>
-<br>研究科学家实习生
-<br>实时图形组
-<br><em>2025 年 10 月 – 2026 年 4 月</em>
+<br>研究科学家实习生（英国） · 实时图形组 · <em>2025 年 10 月 – 2026 年 4 月</em>
 <div style="margin: 8px 0 0 0; font-size: 0.9em;">开发了一个通用的运动感知模块，可接入任意视频质量指标（VQM），模拟人眼的扫视和平滑追踪运动。借助受人类视觉系统（HVS）启发的建模，使标准 VQM 基准能够准确考虑复杂的物体运动轨迹和动态相机运动。</div>
 </div>
 </div>
@@ -125,9 +121,7 @@ permalink: /zh/
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="/assets/images/logo_huawei.png" style="width:60px !important; max-width:60px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">华为英国研究所</span>
-<br>研究科学家实习生
-<br>AI 渲染组
-<br><em>2024 年 10 月 – 2025 年 10 月</em>
+<br>研究科学家实习生（英国） · AI 渲染组 · <em>2024 年 10 月 – 2025 年 10 月</em>
 <div style="margin: 8px 0 0 0; font-size: 0.9em;">提出一种新方法，在视觉质量无损的前提下将端侧设备的计算开销降低 40%。参与端侧 3D Gaussian Splatting（3DGS）框架的开发。</div>
 </div>
 </div>

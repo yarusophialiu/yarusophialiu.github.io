@@ -48,7 +48,7 @@ WeChat: sophiarfl
 <h2 class="col-title">Education</h2>
 <!-- {: .col-title } -->
 
-<div style="display:flex; flex-direction:column; gap:12px; margin:10px 0;">
+<div style="display:flex; flex-direction:column; gap:6px; margin:10px 0;">
 <div style="border:1px solid rgba(128,128,128,0.35); border-radius:10px; box-sizing:border-box; padding:14px 18px; display:flex; gap:18px; align-items:center;">
 <div style="flex:0 0 70px; text-align:center;"><img src="assets/images/logo_cambridge.png" style="height:50px !important; width:auto !important; max-width:100% !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
@@ -102,10 +102,8 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_tencent.png" style="width:80px !important; max-width:80px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">Tencent (Qingyun Plan)</span>
-<br>Research Scientist Intern (China/UK)
-<br>World Model
 <!-- Shenzhen, China -->
-<br><em>Jun 2026 – Present</em>
+<br>Research Scientist Intern (China/UK) · World Model · <em>Jun 2026 – Present</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
 <li>Agentic 3D world generation.</li>
 <li>Trajectory video generation.</li>
@@ -119,10 +117,8 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_nvidia.png" style="width:60px !important; max-width:60px !important; height:auto !important; border-radius:12px;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">NVIDIA</span>
-<br>Research Scientist Intern (UK)
-<br>Real-time Graphics Group
 <!-- · United Kingdom -->
-<br><em>Oct 2025 – Apr 2026</em>
+<br>Research Scientist Intern (UK) · Real-time Graphics Group · <em>Oct 2025 – Apr 2026</em>
 <div style="margin: 8px 0 0 0; font-size: 0.9em;">Developed a universal motion-aware module, attachable to any video quality metric (VQM), that simulates human saccadic and smooth pursuit eye movements. Enabled standard VQM benchmarks to accurately account for complex object trajectories and dynamic camera motion through human-visual-system (HVS)-inspired modeling.</div>
 </div>
 </div>
@@ -130,10 +126,8 @@ WeChat: sophiarfl
 <div style="flex:0 0 84px; text-align:center; padding-top:4px;"><img src="assets/images/logo_huawei.png" style="width:60px !important; max-width:60px !important; height:auto !important;"></div>
 <div style="flex:1 1 auto; min-width:0;">
 <span style="font-weight: bold; font-size: 1.1em;">Huawei R&amp;D UK</span>
-<br>Research Scientist Intern (UK)
-<br>AI Rendering Group
 <!-- United Kingdom -->
-<br><em>Oct 2024 – Oct 2025</em>
+<br>Research Scientist Intern (UK) · AI Rendering Group · <em>Oct 2024 – Oct 2025</em>
 <div style="margin: 8px 0 0 0; font-size: 0.9em;">Proposed a novel method to cut computational overhead by 40% on edge devices with zero degradation in visual fidelity. Worked on 3D Gaussian Splatting (3DGS) framework on edge devices.</div>
 </div>
 </div>
