@@ -20,7 +20,7 @@
 
 <!-- Hi there! I’m a third year PhD student in the Department of CST at University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). My PhD research lies in the intersection field of **Computer Graphics** and **Machine Learning**. My research background includes content adaptive rendering and real-time 3D Reconstruction. I care about **world models** and **embodied AI safety**. -->
 
-Hi there! I'm a PhD candidate in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, with experience in 3D scene generation, 3D reconstruction (3DGS), and agentic pipelines, and a background in perceptual video quality.
+Hi there! I'm a PhD candidate in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, a background in perceptual video quality.
 
 Previously, I earned a B.Sc. in **pure math** at the University of Toronto and an M.Sc. in **computer engineering** at McGill University. I'm just an ordinary person who has been incredibly lucky to meet so many great people along the way. I'm deeply grateful for the guidance and trust of my PhD advisor [Prof. Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/), [Prof. Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) and [Prof. Morgan McGuire](https://casual-effects.com/morgan/index.html) at McGill, and my supervisors at Tencent, NVIDIA and Huawei.
 
@@ -103,8 +103,9 @@ WeChat: sophiarfl
 <br><em>Jun 2026 – Present</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
 <li>Agentic 3D world generation.</li>
-<li>3D scene generation: fused multiple generated videos into one consistent 3DGS scene.</li>
-<li>Co-authored Register3D, a 3D scene generation model conditioned on reconstruction registers: ~40% lower geometric error than prior multi-view methods.</li>
+<li>Trajectory video generation.</li>
+<li>Co-authored Register3D (under review CVPR 2027), a 3D scene generation model conditioned on reconstruction registers.</li>
+<li>Co-authored Recolored Is Not Recovered (under review ICME 2027), an evaluation protocol for background leaks in reprojected RGB-D panoramas.</li>
 </ul>
 </div>
 </div>
@@ -150,8 +151,17 @@ WeChat: sophiarfl
 <br>
 Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 2026
 <br>
-<em>Under review</em>
+<em>Under review, CVPR 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Transfers pretrained 3D reconstruction registers into compact context for 3D scene generation, integrating fragmented partial views into coherent, geometrically consistent scene assets.</p>
+</div>
+<div class="entry-card">
+<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/recolored.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered</span>
+<br>
+Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
+<br>
+<em>Under review, ICME 2027</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">A visibility-partitioned evaluation protocol for background leaks in reprojected RGB-D panoramas, measuring both color error and depth ordering at each leak; across eight inpainting models, none significantly beats nearest-neighbor fill on LPIPS.</p>
 </div>
 <div class="entry-card">
 <img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/vcage.png">
@@ -171,6 +181,15 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <em>Under review</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Predicts the lowest rendering resolution with no visible quality loss from a single full-resolution probe frame, saving 41% of rendered pixels (2.4× a motion-based controller) at 0.82 ms every 240 frames.</p>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We propose a non-reference method leveraging the spatio-temporal limits of human vision to predict the lowest resolution that remains perceptually indistinguishable from maximum quality. This enables highly efficient, perception-guided client-side rendering on power-constrained devices.</p> -->
+</div>
+<div class="entry-card">
+<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/dropfastriseslow.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Drop fast, rise slow: perceptual asymmetry of resolution changes in dynamic resolution scaling</span>
+<br>
+<strong>Yaru Liu</strong>, Rafal Mantiuk
+<br>
+<em>In preparation for SIGGRAPH 2027</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">Psychophysical experiments show that resolution switches in dynamic resolution scaling are no more visible than hidden changes, and that lowering resolution is harder to notice than raising it. We use this asymmetry to derive a policy that drops resolution quickly and restores it gradually; in an interactive game, players could not tell it from full-resolution rendering.</p>
 </div>
 <div class="entry-card">
 <img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="assets/images/spem.jpg">
@@ -204,10 +223,6 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 </div>
 </div>
 </div>
-
-## Hobby
-
-Founded 3 startups (one acquired in 2023), consistently targeting problems with high technical barriers.
 
 ## Patent
 

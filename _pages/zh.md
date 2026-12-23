@@ -99,8 +99,9 @@ permalink: /zh/
 <br><em>2026 年 6 月 – 至今</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
 <li>Agentic 3D 世界生成。</li>
-<li>3D 场景生成：将多段生成视频融合为一个几何一致的 3DGS 场景。</li>
-<li>合著 Register3D，一个以重建 registers 为条件的 3D 场景生成模型：几何误差比此前的多视角方法降低约 40%。</li>
+<li>3D 场景生成。</li>
+<li>合著 Register3D，一个以重建 registers 为条件的 3D 场景生成模型。</li>
+<li>合著 Recolored Is Not Recovered，一个评估 RGB-D 全景图重投影中背景泄漏的评测方案（ICME 2027 审稿中）。</li>
 </ul>
 </div>
 </div>
@@ -147,6 +148,15 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">将预训练 3D 重建模型的 registers 作为 3D 场景生成的紧凑上下文，把零散的局部视角整合为连贯、几何一致的场景资产。</p>
 </div>
 <div class="entry-card">
+<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/recolored.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Recolored Is Not Recovered</span>
+<br>
+Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
+<br>
+<em>ICME 2027 审稿中</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">针对 RGB-D 全景图重投影中背景泄漏的可见性分区评测方案，在每个泄漏处同时衡量颜色误差和深度前后关系；在八个修复模型中，没有一个在 LPIPS 上显著优于最近邻填充。</p>
+</div>
+<div class="entry-card">
 <img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/vcage.png">
 <span style="font-weight: bold; font-size: 1.1em;">V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation</span>
 <br>
@@ -162,6 +172,15 @@ Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 202
 <br>
 <em>审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">仅用一帧全分辨率 probe frame 预测画质无可见损失的最低渲染分辨率，节省 41% 的渲染像素（是基于运动的控制器的 2.4 倍），每 240 帧仅需 0.82 ms。</p>
+</div>
+<div class="entry-card">
+<img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/dropfastriseslow.jpg">
+<span style="font-weight: bold; font-size: 1.1em;">Drop fast, rise slow: perceptual asymmetry of resolution changes in dynamic resolution scaling</span>
+<br>
+<strong>Yaru Liu</strong>, Rafal Mantiuk
+<br>
+<em>准备投稿 SIGGRAPH 2027</em>
+<p style="margin: 8px 0 0 0; font-size: 0.9em;">心理物理实验表明，动态分辨率缩放中分辨率切换的瞬间并不比隐藏切换更容易被察觉，而且降低分辨率比提高分辨率更难被注意到。我们据此设计了"快降慢升"的分辨率调整策略；在交互式游戏中，玩家无法将其与全分辨率渲染区分开。</p>
 </div>
 <div class="entry-card">
 <img class="proj" style="width:100% !important; max-width:100% !important; height:200px !important; object-fit:contain; display:block; margin:0 auto 12px auto; border-radius:8px;" src="/assets/images/spem.jpg">
@@ -193,10 +212,6 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 </div>
 </div>
 </div>
-
-## 兴趣
-
-创办过 3 家初创公司（其中一家于 2023 年被收购），始终专注于技术门槛高的问题。
 
 ## 专利
 
