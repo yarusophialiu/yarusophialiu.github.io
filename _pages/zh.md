@@ -80,7 +80,7 @@ permalink: /zh/
 <style>
 .entry-card { padding:0; margin-bottom:16px; }
 #main .entry-card:not(.proj-card) img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
-.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:12px; align-items:start; width:100%; margin-top:40px; }
+.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:36px; align-items:start; width:100%; margin-top:40px; }
 .two-col > div { min-width:0; }
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
