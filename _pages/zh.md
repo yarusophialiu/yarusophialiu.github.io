@@ -78,16 +78,13 @@ permalink: /zh/
 </div>
 
 <style>
-.entry-card { padding:16px; border:1px solid rgba(128,128,128,0.25); border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,0.06); margin-bottom:18px; transition:box-shadow .2s ease, transform .2s ease; }
-.entry-card:hover { box-shadow:0 6px 16px rgba(0,0,0,0.12); transform:translateY(-2px); }
+.entry-card { padding:0; margin-bottom:16px; }
 #main .entry-card:not(.proj-card) img.proj { display:block; width:100%; height:200px !important; object-fit:contain; margin:0 auto 12px auto; border-radius:8px; }
-.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start; width:100%; margin-top:40px; }
+.two-col { display:grid !important; grid-template-columns:minmax(0,1fr); gap:12px; align-items:start; width:100%; margin-top:40px; }
 .two-col > div { min-width:0; }
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
 .proj-card { display:flex; gap:20px; align-items:center; }
-.entry-card.proj-card { border:none; box-shadow:none; border-radius:0; padding:0; margin-bottom:28px; }
-.entry-card.proj-card:hover { box-shadow:none; transform:none; }
 .proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:180px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
 .proj-card .proj-text { flex:1 1 auto; min-width:0; }
 @media (max-width:600px) { .proj-card { flex-direction:column; align-items:stretch; } .proj-card img.proj { width:100% !important; max-width:100% !important; } }
