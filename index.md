@@ -20,7 +20,7 @@
 
 <!-- Hi there! I’m a third year PhD student in the Department of CST at University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). My PhD research lies in the intersection field of **Computer Graphics** and **Machine Learning**. My research background includes content adaptive rendering and real-time 3D Reconstruction. I care about **world models** and **embodied AI safety**. -->
 
-Hi there! I'm a PhD candidate in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation**, a background in perceptual video quality.
+Hi there! I'm a PhD candidate in the Department of Computer Science and Technology at the University of Cambridge, advised by Prof. [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/). I work toward **3D-consistent video and world generation** and **content-adaptive rendering**.
 
 Previously, I earned a B.Sc. in **pure math** at the University of Toronto and an M.Sc. in **computer engineering** at McGill University. I'm just an ordinary person who has been incredibly lucky to meet so many great people along the way. I'm deeply grateful for the guidance and trust of my PhD advisor [Prof. Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/), [Prof. Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) and [Prof. Morgan McGuire](https://casual-effects.com/morgan/index.html) at McGill, and my supervisors at Tencent, NVIDIA and Huawei.
 
@@ -106,6 +106,7 @@ WeChat: sophiarfl
 <li>Trajectory video generation.</li>
 <li>Co-authored Register3D (under review CVPR 2027), a 3D scene generation model conditioned on reconstruction registers.</li>
 <li>Co-authored Recolored Is Not Recovered (under review ICME 2027), an evaluation protocol for background leaks in reprojected RGB-D panoramas.</li>
+<li>3D reconstruction (3DGS).</li>
 </ul>
 </div>
 </div>
@@ -178,7 +179,7 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <br>
 <strong>Yaru Liu</strong>, 2026
 <br>
-<em>Under review</em>
+<em>Under review, CVPR 2027</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">Predicts the lowest rendering resolution with no visible quality loss from a single full-resolution probe frame, saving 41% of rendered pixels (2.4× a motion-based controller) at 0.82 ms every 240 frames.</p>
 <!-- <p style="margin: 8px 0 0 0; font-size: 0.9em;">We propose a non-reference method leveraging the spatio-temporal limits of human vision to predict the lowest resolution that remains perceptually indistinguishable from maximum quality. This enables highly efficient, perception-guided client-side rendering on power-constrained devices.</p> -->
 </div>
@@ -223,6 +224,10 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 </div>
 </div>
 </div>
+
+## Open Source Frameworks
+
+- Lead **TrajZip**: Shrink robot trajectory datasets by ~90% without hurting policy training. [[GitHub]](https://github.com/yarusophialiu/TrajZip)
 
 ## Patent
 

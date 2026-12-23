@@ -20,7 +20,7 @@ permalink: /zh/
   <div style="flex: 1 1 400px;" markdown="1">
 <h1 style="text-align: center; border-bottom: none; margin: 0 0 15px 0;">刘芮菲 <span style="font-size:0.6em; font-weight:normal;">Yaru Liu</span></h1>
 
-你好！我是剑桥大学计算机科学与技术系的博士候选人，导师是 [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/) 教授。我的研究方向是 **3D 一致的视频与世界生成**，做过 3D 场景生成、3D 重建（3DGS）和 agentic pipeline，此前的研究背景是感知视频质量评估。
+你好！我是剑桥大学计算机科学与技术系的博士候选人，导师是 [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/) 教授。我的研究方向是 **3D 一致的视频与世界生成**和**内容自适应渲染**。
 
 我本科在多伦多大学读**纯数学**，硕士在麦吉尔大学读**计算机工程**。我只是一个普通人，很幸运一路上遇到了许多优秀的人。由衷感谢我的博士导师 [Rafal Mantiuk](https://www.cl.cam.ac.uk/~rkm38/) 教授、麦吉尔大学的 [Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) 教授和 [Morgan McGuire](https://casual-effects.com/morgan/index.html) 教授，以及我在腾讯、英伟达和华为的导师们的指导与信任。
 
@@ -99,9 +99,10 @@ permalink: /zh/
 <br><em>2026 年 6 月 – 至今</em>
 <ul style="margin: 8px 0 0 0; padding-left: 18px; font-size: 0.9em;">
 <li>Agentic 3D 世界生成。</li>
-<li>3D 场景生成。</li>
-<li>合著 Register3D，一个以重建 registers 为条件的 3D 场景生成模型。</li>
-<li>合著 Recolored Is Not Recovered，一个评估 RGB-D 全景图重投影中背景泄漏的评测方案（ICME 2027 审稿中）。</li>
+<li>轨迹视频生成。</li>
+<li>合著 Register3D（CVPR 2027 审稿中），一个以重建 registers 为条件的 3D 场景生成模型。</li>
+<li>合著 Recolored Is Not Recovered（ICME 2027 审稿中），一个评估 RGB-D 全景图重投影中背景泄漏的评测方案。</li>
+<li>3D 重建（3DGS）。</li>
 </ul>
 </div>
 </div>
@@ -144,7 +145,7 @@ permalink: /zh/
 <br>
 Zixiang Ai*, Tiankuo Zhang*, Zehua Zang*, <strong>Yaru Liu</strong>, et al., 2026
 <br>
-<em>审稿中</em>
+<em>CVPR 2027 审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">将预训练 3D 重建模型的 registers 作为 3D 场景生成的紧凑上下文，把零散的局部视角整合为连贯、几何一致的场景资产。</p>
 </div>
 <div class="entry-card">
@@ -170,7 +171,7 @@ Han Tang*, Xuanqi Liao*, <strong>Yaru Liu</strong>, et al.
 <br>
 <strong>Yaru Liu</strong>, 2026
 <br>
-<em>审稿中</em>
+<em>CVPR 2027 审稿中</em>
 <p style="margin: 8px 0 0 0; font-size: 0.9em;">仅用一帧全分辨率 probe frame 预测画质无可见损失的最低渲染分辨率，节省 41% 的渲染像素（是基于运动的控制器的 2.4 倍），每 240 帧仅需 0.82 ms。</p>
 </div>
 <div class="entry-card">
@@ -212,6 +213,10 @@ Chenliang Zhou, Zheyuan Hu, Alejandro Sztrajman, Yancheng Cai, <strong>Yaru Liu<
 </div>
 </div>
 </div>
+
+## 开源项目
+
+- 主导开发 **TrajZip**：在不影响策略训练的前提下，将机器人轨迹数据集压缩约 90%。[[GitHub]](https://github.com/yarusophialiu/TrajZip)
 
 ## 专利
 
