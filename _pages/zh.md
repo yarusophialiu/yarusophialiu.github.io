@@ -85,6 +85,7 @@ permalink: /zh/
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
 .proj-card { display:flex; gap:20px; align-items:center; }
+.entry-card.proj-card { margin-bottom:28px; }
 .proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:150px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
 .proj-card .proj-text { flex:1 1 auto; min-width:0; font-size:0.85em; line-height:1.4; }
 .proj-card .proj-text p { font-size:0.95em !important; margin:4px 0 0 0 !important; }

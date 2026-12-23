@@ -63,8 +63,8 @@ WeChat: sophiarfl
 <div style="flex:1 1 auto; min-width:0;">
 <div style="font-weight:bold; font-size:1.05em;">McGill University</div>
 <div style="font-size:0.9em; margin-top:4px;">M.Sc. in Computer Engineering</div>
-<div style="font-size:0.9em; margin-top:4px;"><strong>GPA 3.94/4.0</strong></div>
-<div style="font-size:0.9em; margin-top:4px;">Ranked <strong>1st</strong> in core coursework</div>
+<!-- <div style="font-size:0.9em; margin-top:4px;"><strong>GPA 3.94/4.0</strong></div> -->
+<div style="font-size:0.9em; margin-top:4px;">Ranked <strong>1st</strong> in core coursework (GPA 3.94/4.0)</div>
 <div style="font-size:0.9em; margin-top:4px;">Supervised by <a href="https://www.cim.mcgill.ca/~derek/">Prof. Derek Nowrouzezahrai</a> and <a href="https://casual-effects.com/morgan/index.html">Prof. Morgan McGuire</a></div>
 <div style="font-size:0.9em; margin-top:4px;"><em>Sep 2021 – Aug 2023</em></div>
 </div>
@@ -88,6 +88,7 @@ WeChat: sophiarfl
 @media (max-width:600px) { .two-col { grid-template-columns:minmax(0,1fr); } }
 .col-title { display:inline-block; padding-bottom:8px; margin:0 0 20px 0; border-bottom:3px solid #4da6ff !important; }
 .proj-card { display:flex; gap:20px; align-items:center; }
+.entry-card.proj-card { margin-bottom:28px; }
 .proj-card img.proj { flex:0 0 28%; width:28% !important; max-width:28% !important; height:auto !important; max-height:150px; object-fit:contain; margin:0 !important; border-radius:0 !important; }
 .proj-card .proj-text { flex:1 1 auto; min-width:0; font-size:0.85em; line-height:1.4; }
 .proj-card .proj-text p { font-size:0.95em !important; margin:4px 0 0 0 !important; }
